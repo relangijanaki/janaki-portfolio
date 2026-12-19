@@ -579,19 +579,23 @@ footer {
     }
 }
 
+
 /* Fix Desktop Navigation */
 
 @media screen and (min-width: 769px) {
+
     nav {
         display: flex;
         align-items: center;
-        justify-content: space-between;
+        justify-content: flex-end;
+        width: 100%;
     }
 
     nav ul {
         display: flex;
         flex-direction: row;
         align-items: center;
+        justify-content: flex-end;
         gap: 25px;
         list-style: none;
         margin: 0;
